@@ -21,7 +21,7 @@ window.NUTS = [
     desc: 'A classic, evenly shaped nut with a dark, ribbed husk.' },
   { id: '0007329', type: 'nut', img: 'nut-0007329', w: 25.3, l: 24.2, g: 16.7, price: 600, status: 'sold', soldOn: '2026-11-18',
     desc: 'A compact, rounded nut with a dark, deeply grooved husk.' },
-  { id: '0007330', type: 'nut', img: 'nut-0007330', w: 27, l: 27.9, g: 15.3, price: 600, status: 'available',
+  { id: '0007330', type: 'nut', img: 'nut-0007330', w: 27, l: 27.9, g: 15.3, price: 600, status: 'sold', soldOn: '2026-12-11',
     desc: 'A rounded, heart-shaped nut with natural fibres at its base.' },
   { id: '0010565', type: 'nut', img: 'nut-0010565', w: 22.7, l: 25.3, g: 15.1, price: 600, status: 'available',
     desc: 'A petite, dark nut with a striking golden fibre line.' },
